@@ -1,0 +1,72 @@
+{
+  "canonicalKeys": [
+    "Pop",
+    "Rock",
+    "Hip-Hop",
+    "Jazz",
+    "Classical",
+    "Electronic",
+    "R&B",
+    "Country",
+    "Blues",
+    "Reggae",
+    "Soul",
+    "Folk",
+    "Indie",
+    "Metal",
+    "Punk",
+    "Funk",
+    "Latin",
+    "Disco",
+    "Lo-Fi",
+    "Trap",
+    "Synthwave",
+    "Drill"
+  ],
+  "keywordRules": [
+    {
+      "pattern": "hip.?hop|rap|trap|drill",
+      "key": "Hip-Hop"
+    },
+    {
+      "pattern": "r&b|rhythm and blues|soul",
+      "key": "R&B"
+    },
+    {
+      "pattern": "rock|punk|metal|grunge|indie",
+      "key": "Rock"
+    },
+    {
+      "pattern": "pop|disco|synth",
+      "key": "Pop"
+    },
+    {
+      "pattern": "jazz|swing|blues",
+      "key": "Jazz"
+    },
+    {
+      "pattern": "classic|orchestr|baroque|symph",
+      "key": "Classical"
+    },
+    {
+      "pattern": "techno|electro|house|edm|trance|ambient|lo.?fi",
+      "key": "Electronic"
+    },
+    {
+      "pattern": "country|folk|bluegrass",
+      "key": "Country"
+    },
+    {
+      "pattern": "reggae|dancehall|ska",
+      "key": "Reggae"
+    },
+    {
+      "pattern": "latin|salsa|mariachi|reggaeton",
+      "key": "Latin"
+    },
+    {
+      "pattern": "funk",
+      "key": "Funk"
+    }
+  ]
+}

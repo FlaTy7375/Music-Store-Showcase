@@ -1,0 +1,1 @@
+export const COVER_CACHE_VERSION = 5;

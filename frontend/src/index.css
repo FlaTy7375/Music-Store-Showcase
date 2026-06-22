@@ -1,0 +1,90 @@
+:root {
+  --bg-color: #121218;
+  --bg-elevated: #1e1e26;
+  --player-bg: #282830;
+  --text-color: #ffffff;
+  --text-muted: #b3b3c4;
+  --text-subtle: #8a8799;
+  --accent-color: #c7b9ff;
+  --accent-hover: #d8ccff;
+  --accent-on: #1a1625;
+  --card-bg: #1e1e26;
+  --border-color: rgba(255, 255, 255, 0.08);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.45);
+  --font-family: 'Inter', system-ui, sans-serif;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  padding-left: env(safe-area-inset-left, 0);
+  padding-right: env(safe-area-inset-right, 0);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-family);
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-image:
+    radial-gradient(at 0% 0%, rgba(199, 185, 255, 0.06) 0, transparent 45%),
+    radial-gradient(at 100% 100%, rgba(120, 90, 180, 0.08) 0, transparent 50%);
+  background-attachment: scroll;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+input, select, button {
+  font-family: var(--font-family);
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  backdrop-filter: none;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus, select:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 2px rgba(199, 185, 255, 0.25);
+}
+
+input[type="range"] {
+  border: none;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+input[type="range"]:focus {
+  box-shadow: none;
+}
+
+button:not(.icon-btn):not(.view-toggle-btn):not(.icon-btn-play):not(.toolbar-icon-btn):not(.custom-select-trigger):not(.custom-select-option):not(.stepper-btn):not(.gallery-toolbar-btn) {
+  background: var(--accent-color);
+  color: var(--accent-on);
+  cursor: pointer;
+  font-weight: 600;
+  border: none;
+}
+
+button:not(.icon-btn):not(.view-toggle-btn):not(.icon-btn-play):not(.toolbar-icon-btn):not(.custom-select-trigger):not(.custom-select-option):not(.stepper-btn):not(.gallery-toolbar-btn):hover {
+  background: var(--accent-hover);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.glass-panel {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: var(--glass-shadow);
+}

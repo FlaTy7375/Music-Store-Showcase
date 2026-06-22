@@ -1,0 +1,25 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "@faker-js/faker": "^10.5.0",
+    "archiver": "^8.0.0",
+    "axios": "^1.18.0",
+    "canvas": "^3.2.3",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "seedrandom": "^3.0.5",
+    "tonal": "^6.4.3",
+    "unique-names-generator": "^4.7.1"
+  }
+}

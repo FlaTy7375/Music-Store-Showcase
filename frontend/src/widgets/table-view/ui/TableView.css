@@ -1,0 +1,347 @@
+.music-panel {
+  overflow: visible;
+  margin-bottom: 1.5rem;
+}
+
+.table-container {
+  position: relative;
+  overflow: visible;
+  padding: 0 0 1.5rem;
+}
+
+.table-full-rule--head {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 0;
+  border-top: 1px solid var(--border-color);
+  pointer-events: none;
+}
+
+.songs-grid {
+  --song-cols: 52px 4.5rem minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 0.85fr) 5rem;
+  width: 100%;
+}
+
+.songs-grid-header,
+.songs-grid-line {
+  display: grid;
+  grid-template-columns: var(--song-cols);
+  align-items: center;
+  width: 100%;
+}
+
+.songs-grid-th {
+  padding: 1rem;
+  font-weight: 600;
+  color: var(--text-subtle);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-align: left;
+  min-width: 0;
+}
+
+.songs-grid-cover-head {
+  padding: 0.4rem 0.5rem;
+}
+
+.songs-grid-line {
+  cursor: pointer;
+  transition: background-color 0.2s;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.songs-grid-line:hover {
+  background-color: rgba(199, 185, 255, 0.06);
+}
+
+.songs-grid-line.is-last {
+  border-bottom: none;
+}
+
+.songs-grid-cover {
+  padding: 0.4rem 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.songs-grid-cell {
+  padding: 1rem;
+  text-align: left;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.songs-grid-index {
+  width: 4.5rem;
+  white-space: nowrap;
+}
+
+.table-cover-thumb {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+  background: rgba(255, 255, 255, 0.05);
+  flex-shrink: 0;
+}
+
+.songs-grid-expanded {
+  border-bottom: 1px solid var(--border-color);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.songs-grid-expanded.is-last {
+  border-bottom: none;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 0;
+  padding: 1.25rem 1rem 0.5rem;
+  border-top: 1px solid var(--border-color);
+  align-items: center;
+}
+
+.pagination span {
+  color: var(--text-muted);
+}
+
+.details-container {
+  display: flex;
+  gap: 2rem;
+  padding: 1rem;
+  align-items: flex-start;
+}
+
+.details-song-meta {
+  margin-bottom: 0.75rem;
+}
+
+.details-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.details-artist {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--text-muted, rgba(255, 255, 255, 0.72));
+}
+
+.details-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.export-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: rgba(255, 255, 255, 0.06);
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  transition: background 0.15s ease;
+}
+
+.export-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.export-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.cover-wrapper {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.details-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.review {
+  font-style: italic;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.play-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 20px;
+  font-weight: bold;
+  background: var(--accent-color);
+  width: fit-content;
+  border: none;
+  color: var(--accent-on);
+  cursor: pointer;
+}
+
+.play-btn:hover {
+  background: var(--accent-hover);
+}
+
+.play-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.details-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2.5rem 1rem;
+  min-height: 12rem;
+}
+
+@media (max-width: 960px) {
+  .songs-grid {
+    --song-cols: 48px 3.5rem minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 0.85fr) 4.5rem;
+  }
+
+  .songs-grid-th:nth-child(5),
+  .songs-grid-line>.songs-grid-cell:nth-child(5) {
+    display: none;
+  }
+
+  .songs-grid-th,
+  .songs-grid-cell {
+    padding: 0.85rem 0.65rem;
+  }
+
+  .songs-grid-cover,
+  .songs-grid-cover-head {
+    padding: 0.35rem 0.45rem;
+  }
+}
+
+@media (max-width: 860px) {
+  .details-container {
+    gap: 1.25rem;
+    padding: 0.85rem;
+  }
+
+  .cover-wrapper {
+    width: 168px;
+    height: 168px;
+  }
+}
+
+@media (max-width: 640px) {
+  .songs-grid {
+    --song-cols: 48px minmax(0, 1fr) auto;
+  }
+
+  .songs-grid-header {
+    display: none;
+  }
+
+  .table-full-rule--head {
+    display: none;
+  }
+
+  .songs-grid-line {
+    grid-template-rows: auto auto;
+    align-items: center;
+  }
+
+  .songs-grid-index,
+  .songs-grid-line>.songs-grid-cell:nth-child(5),
+  .songs-grid-line>.songs-grid-cell:nth-child(6) {
+    display: none;
+  }
+
+  .songs-grid-cover {
+    grid-row: 1 / span 2;
+    grid-column: 1;
+  }
+
+  .songs-grid-line>.songs-grid-cell:nth-child(3) {
+    grid-column: 2;
+    grid-row: 1;
+    padding: 0.55rem 0.45rem 0.12rem 0.2rem;
+    font-weight: 600;
+    font-size: 0.92rem;
+  }
+
+  .songs-grid-line>.songs-grid-cell:nth-child(4) {
+    grid-column: 2;
+    grid-row: 2;
+    padding: 0.12rem 0.45rem 0.55rem 0.2rem;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+  }
+
+  .songs-grid-line>.songs-grid-cell:nth-child(7) {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    padding: 0.5rem 0.65rem 0.5rem 0;
+    font-size: 0.85rem;
+    color: var(--text-subtle);
+  }
+
+  .table-cover-thumb {
+    width: 44px;
+    height: 44px;
+  }
+
+  .details-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .cover-wrapper {
+    width: min(100%, 260px);
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .details-content {
+    align-items: center;
+  }
+
+  .pagination {
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    padding: 1rem 0.75rem 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .pagination button {
+    padding: 0.45rem 0.7rem;
+    font-size: 0.85rem;
+  }
+}

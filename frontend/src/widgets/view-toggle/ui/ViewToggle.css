@@ -1,0 +1,44 @@
+.view-toggle-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+}
+
+.view-toggle {
+  display: flex;
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.view-toggle-btn {
+  background: transparent !important;
+  color: var(--text-subtle) !important;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.view-toggle-btn.active {
+  background: rgba(199, 185, 255, 0.15) !important;
+  color: var(--text-color) !important;
+}
+
+@media (max-width: 640px) {
+  .view-toggle-row {
+    justify-content: stretch;
+  }
+
+  .view-toggle {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .view-toggle-btn {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

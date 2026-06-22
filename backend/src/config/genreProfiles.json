@@ -1,0 +1,1098 @@
+{
+  "profiles": {
+    "Pop": {
+      "bpm": [
+        100,
+        124
+      ],
+      "mode": "major",
+      "drumKit": "acoustic",
+      "lead": [
+        "piano",
+        "guitar-acoustic",
+        "xylophone",
+        "synth-pluck",
+        "flute"
+      ],
+      "comp": [
+        "piano",
+        "guitar-acoustic",
+        "synth-keys",
+        "harmonium"
+      ],
+      "bass": [
+        "bass-electric",
+        "synth-bass"
+      ],
+      "pad": [
+        null,
+        "synth-pad",
+        "violin"
+      ],
+      "groove": [
+        "modern",
+        "four",
+        "soul"
+      ],
+      "compStyle": [
+        "block",
+        "arp"
+      ],
+      "bassStyle": [
+        "eighths",
+        "octave",
+        "root"
+      ],
+      "swing": 0,
+      "reverb": 1.8,
+      "delay": 0.16,
+      "leadOct": 5,
+      "density": 0.62,
+      "palette": [
+        "#FF4D8D",
+        "#FF8FB1",
+        "#FFD66B",
+        "#7AE7C7",
+        "#5B8DEF"
+      ],
+      "mood": "vibrant"
+    },
+    "Rock": {
+      "bpm": [
+        112,
+        150
+      ],
+      "mode": "either",
+      "drumKit": "acoustic",
+      "lead": [
+        "guitar-electric"
+      ],
+      "comp": [
+        "guitar-electric"
+      ],
+      "bass": "bass-electric",
+      "pad": [
+        null
+      ],
+      "groove": [
+        "rock",
+        "shuffle"
+      ],
+      "compStyle": [
+        "power",
+        "comp"
+      ],
+      "bassStyle": [
+        "eighths",
+        "root"
+      ],
+      "swing": 0,
+      "reverb": 1.2,
+      "delay": 0.1,
+      "leadOct": 4,
+      "density": 0.75,
+      "palette": [
+        "#1A1014",
+        "#7B1E22",
+        "#C2410C",
+        "#E8A33D",
+        "#F2E6C9"
+      ],
+      "mood": "warm"
+    },
+    "Hip-Hop": {
+      "bpm": [
+        76,
+        94
+      ],
+      "mode": "minor",
+      "drumKit": "trap",
+      "lead": [
+        "piano",
+        "harp",
+        "xylophone",
+        "synth-keys"
+      ],
+      "comp": [
+        "piano",
+        "harp",
+        "synth-keys"
+      ],
+      "bass": [
+        "808",
+        "contrabass"
+      ],
+      "pad": [
+        "harmonium",
+        "synth-pad",
+        null,
+        "violin"
+      ],
+      "groove": [
+        "trap",
+        "lofi",
+        "halftime"
+      ],
+      "compStyle": [
+        "block",
+        "arp"
+      ],
+      "bassStyle": [
+        "root",
+        "syncopated"
+      ],
+      "swing": 0.08,
+      "reverb": 1.5,
+      "delay": 0.2,
+      "leadOct": 5,
+      "density": 0.42,
+      "palette": [
+        "#0B0B0F",
+        "#241B2F",
+        "#7A2BE0",
+        "#C026D3",
+        "#F5C542"
+      ],
+      "mood": "dark"
+    },
+    "Jazz": {
+      "bpm": [
+        96,
+        150
+      ],
+      "mode": "dorian",
+      "drumKit": "acoustic",
+      "lead": [
+        "saxophone",
+        "trumpet",
+        "piano",
+        "clarinet",
+        "trombone"
+      ],
+      "comp": [
+        "piano",
+        "guitar-nylon",
+        "harmonium"
+      ],
+      "bass": [
+        "contrabass",
+        "bass-electric"
+      ],
+      "pad": [
+        null
+      ],
+      "groove": [
+        "swing",
+        "shuffle"
+      ],
+      "compStyle": [
+        "comp",
+        "block"
+      ],
+      "bassStyle": [
+        "walking",
+        "root"
+      ],
+      "swing": 0.26,
+      "reverb": 1.7,
+      "delay": 0,
+      "leadOct": 4,
+      "density": 0.65,
+      "palette": [
+        "#10131A",
+        "#1F2A44",
+        "#274060",
+        "#C9A24B",
+        "#E9D8A6"
+      ],
+      "mood": "cool"
+    },
+    "Classical": {
+      "bpm": [
+        62,
+        104
+      ],
+      "mode": "either",
+      "drumKit": "none",
+      "lead": [
+        "violin",
+        "flute",
+        "piano",
+        "cello",
+        "clarinet"
+      ],
+      "comp": [
+        "piano",
+        "harp"
+      ],
+      "bass": [
+        "cello",
+        "contrabass"
+      ],
+      "pad": [
+        "violin",
+        null,
+        "french-horn"
+      ],
+      "groove": [
+        "ballad"
+      ],
+      "compStyle": [
+        "arp",
+        "block",
+        "fingerpick"
+      ],
+      "bassStyle": [
+        "root",
+        "walking"
+      ],
+      "swing": 0,
+      "reverb": 3.4,
+      "delay": 0,
+      "leadOct": 5,
+      "density": 0.6,
+      "palette": [
+        "#1B1610",
+        "#3E2F1C",
+        "#7A5C2E",
+        "#C9A24B",
+        "#EFE3C2"
+      ],
+      "mood": "earthy"
+    },
+    "Electronic": {
+      "bpm": [
+        118,
+        130
+      ],
+      "mode": "minor",
+      "drumKit": "acoustic",
+      "lead": [
+        "synth-saw",
+        "synth-pluck",
+        "piano",
+        "xylophone"
+      ],
+      "comp": [
+        "synth-keys",
+        "piano",
+        "synth-pad"
+      ],
+      "bass": [
+        "synth-bass",
+        "808",
+        "bass-electric"
+      ],
+      "pad": [
+        "synth-pad",
+        "harmonium"
+      ],
+      "groove": [
+        "four",
+        "modern",
+        "trap"
+      ],
+      "compStyle": [
+        "arp",
+        "block"
+      ],
+      "bassStyle": [
+        "octave",
+        "syncopated",
+        "eighths"
+      ],
+      "swing": 0,
+      "reverb": 1.9,
+      "delay": 0.22,
+      "leadOct": 5,
+      "density": 0.66,
+      "palette": [
+        "#040A18",
+        "#0E2A4A",
+        "#1FB6C9",
+        "#39FF14",
+        "#E6F9FF"
+      ],
+      "mood": "cool"
+    },
+    "R&B": {
+      "bpm": [
+        68,
+        92
+      ],
+      "mode": "minor",
+      "drumKit": "trap",
+      "lead": [
+        "piano",
+        "saxophone",
+        "xylophone",
+        "synth-keys"
+      ],
+      "comp": [
+        "piano",
+        "synth-keys",
+        "harmonium"
+      ],
+      "bass": [
+        "808",
+        "bass-electric"
+      ],
+      "pad": [
+        "harmonium",
+        "synth-pad",
+        "violin",
+        null
+      ],
+      "groove": [
+        "trap",
+        "lofi",
+        "soul"
+      ],
+      "compStyle": [
+        "block",
+        "arp"
+      ],
+      "bassStyle": [
+        "syncopated",
+        "root"
+      ],
+      "swing": 0.16,
+      "reverb": 1.9,
+      "delay": 0.18,
+      "leadOct": 5,
+      "density": 0.45,
+      "palette": [
+        "#160B1E",
+        "#3B1D4E",
+        "#8B2FB0",
+        "#E36BB8",
+        "#F7D9E3"
+      ],
+      "mood": "vibrant"
+    },
+    "Country": {
+      "bpm": [
+        92,
+        132
+      ],
+      "mode": "major",
+      "drumKit": "acoustic",
+      "lead": [
+        "guitar-acoustic",
+        "guitar-nylon",
+        "violin"
+      ],
+      "comp": [
+        "guitar-acoustic",
+        "piano"
+      ],
+      "bass": "bass-electric",
+      "pad": [
+        null
+      ],
+      "groove": [
+        "country",
+        "soul",
+        "folk"
+      ],
+      "compStyle": [
+        "fingerpick",
+        "block"
+      ],
+      "bassStyle": [
+        "root",
+        "eighths"
+      ],
+      "swing": 0.1,
+      "reverb": 1.4,
+      "delay": 0.1,
+      "leadOct": 4,
+      "density": 0.65,
+      "palette": [
+        "#2A1C0E",
+        "#6B4A23",
+        "#B5793A",
+        "#E2B970",
+        "#F3E7CB"
+      ],
+      "mood": "earthy"
+    },
+    "Blues": {
+      "bpm": [
+        70,
+        108
+      ],
+      "mode": "minor",
+      "drumKit": "acoustic",
+      "lead": [
+        "guitar-electric",
+        "saxophone",
+        "trumpet",
+        "piano"
+      ],
+      "comp": [
+        "piano",
+        "guitar-electric",
+        "harmonium"
+      ],
+      "bass": [
+        "bass-electric",
+        "contrabass"
+      ],
+      "pad": [
+        null
+      ],
+      "groove": [
+        "shuffle",
+        "swing"
+      ],
+      "compStyle": [
+        "comp",
+        "block"
+      ],
+      "bassStyle": [
+        "walking",
+        "root"
+      ],
+      "swing": 0.24,
+      "reverb": 1.6,
+      "delay": 0.12,
+      "leadOct": 4,
+      "density": 0.6,
+      "palette": [
+        "#0A0F1A",
+        "#16263F",
+        "#33526E",
+        "#6E8FB0",
+        "#D7C9A3"
+      ],
+      "mood": "cool"
+    },
+    "Reggae": {
+      "bpm": [
+        68,
+        90
+      ],
+      "mode": "major",
+      "drumKit": "acoustic",
+      "lead": [
+        "trumpet",
+        "trombone",
+        "guitar-electric"
+      ],
+      "comp": [
+        "guitar-electric",
+        "harmonium"
+      ],
+      "bass": "bass-electric",
+      "pad": [
+        "harmonium",
+        null
+      ],
+      "groove": [
+        "reggae"
+      ],
+      "compStyle": [
+        "offbeat"
+      ],
+      "bassStyle": [
+        "syncopated",
+        "root"
+      ],
+      "swing": 0.1,
+      "reverb": 1.5,
+      "delay": 0.26,
+      "leadOct": 4,
+      "density": 0.5,
+      "palette": [
+        "#0B1F0E",
+        "#1E5B2A",
+        "#F2C200",
+        "#E8531B",
+        "#D7202A"
+      ],
+      "mood": "vibrant"
+    },
+    "Soul": {
+      "bpm": [
+        72,
+        100
+      ],
+      "mode": "major",
+      "drumKit": "acoustic",
+      "lead": [
+        "saxophone",
+        "trumpet",
+        "trombone",
+        "piano"
+      ],
+      "comp": [
+        "harmonium",
+        "piano"
+      ],
+      "bass": "bass-electric",
+      "pad": [
+        "harmonium",
+        null
+      ],
+      "groove": [
+        "soul",
+        "shuffle"
+      ],
+      "compStyle": [
+        "block",
+        "comp"
+      ],
+      "bassStyle": [
+        "syncopated",
+        "walking"
+      ],
+      "swing": 0.18,
+      "reverb": 1.7,
+      "delay": 0.12,
+      "leadOct": 4,
+      "density": 0.6,
+      "palette": [
+        "#1E0E0A",
+        "#5A241A",
+        "#A8472A",
+        "#E0944C",
+        "#F3DCAE"
+      ],
+      "mood": "warm"
+    },
+    "Folk": {
+      "bpm": [
+        80,
+        120
+      ],
+      "mode": "major",
+      "drumKit": "none",
+      "lead": [
+        "guitar-acoustic",
+        "guitar-nylon",
+        "violin",
+        "flute",
+        "clarinet"
+      ],
+      "comp": [
+        "guitar-acoustic",
+        "guitar-nylon",
+        "piano"
+      ],
+      "bass": "bass-electric",
+      "pad": [
+        null
+      ],
+      "groove": [
+        "folk"
+      ],
+      "compStyle": [
+        "fingerpick",
+        "arp"
+      ],
+      "bassStyle": [
+        "root"
+      ],
+      "swing": 0.05,
+      "reverb": 1.8,
+      "delay": 0.1,
+      "leadOct": 4,
+      "density": 0.6,
+      "palette": [
+        "#241E12",
+        "#4F4326",
+        "#8A7A45",
+        "#C2B280",
+        "#EFE8CE"
+      ],
+      "mood": "earthy"
+    },
+    "Indie": {
+      "bpm": [
+        104,
+        134
+      ],
+      "mode": "either",
+      "drumKit": "acoustic",
+      "lead": [
+        "guitar-electric",
+        "guitar-acoustic",
+        "piano",
+        "synth-keys"
+      ],
+      "comp": [
+        "guitar-electric",
+        "piano",
+        "synth-keys",
+        "harmonium"
+      ],
+      "bass": "bass-electric",
+      "pad": [
+        "harmonium",
+        "synth-pad",
+        null,
+        "violin"
+      ],
+      "groove": [
+        "rock",
+        "four",
+        "modern",
+        "soul"
+      ],
+      "compStyle": [
+        "arp",
+        "block",
+        "power"
+      ],
+      "bassStyle": [
+        "eighths",
+        "root"
+      ],
+      "swing": 0,
+      "reverb": 2,
+      "delay": 0.18,
+      "leadOct": 4,
+      "density": 0.65,
+      "palette": [
+        "#0E1726",
+        "#27496D",
+        "#6FB3B8",
+        "#F3C969",
+        "#FCEFD8"
+      ],
+      "mood": "cool"
+    },
+    "Metal": {
+      "bpm": [
+        140,
+        184
+      ],
+      "mode": "minor",
+      "drumKit": "acoustic",
+      "lead": [
+        "guitar-electric"
+      ],
+      "comp": [
+        "guitar-electric"
+      ],
+      "bass": "bass-electric",
+      "pad": [
+        null
+      ],
+      "groove": [
+        "rock"
+      ],
+      "compStyle": [
+        "power"
+      ],
+      "bassStyle": [
+        "eighths"
+      ],
+      "swing": 0,
+      "reverb": 1,
+      "delay": 0.08,
+      "leadOct": 4,
+      "density": 0.85,
+      "palette": [
+        "#050507",
+        "#16161C",
+        "#3A3A45",
+        "#8A0F1A",
+        "#C7CDD6"
+      ],
+      "mood": "dark"
+    },
+    "Punk": {
+      "bpm": [
+        150,
+        184
+      ],
+      "mode": "major",
+      "drumKit": "acoustic",
+      "lead": [
+        "guitar-electric"
+      ],
+      "comp": [
+        "guitar-electric"
+      ],
+      "bass": "bass-electric",
+      "pad": [
+        null
+      ],
+      "groove": [
+        "rock"
+      ],
+      "compStyle": [
+        "power"
+      ],
+      "bassStyle": [
+        "eighths",
+        "root"
+      ],
+      "swing": 0,
+      "reverb": 0.9,
+      "delay": 0.06,
+      "leadOct": 4,
+      "density": 0.9,
+      "palette": [
+        "#0A0A0A",
+        "#E01E5A",
+        "#F5D90A",
+        "#1F1F1F",
+        "#F2F2F2"
+      ],
+      "mood": "vibrant"
+    },
+    "Funk": {
+      "bpm": [
+        98,
+        120
+      ],
+      "mode": "dorian",
+      "drumKit": "acoustic",
+      "lead": [
+        "guitar-electric",
+        "saxophone",
+        "trumpet",
+        "trombone"
+      ],
+      "comp": [
+        "guitar-electric",
+        "harmonium",
+        "piano"
+      ],
+      "bass": "bass-electric",
+      "pad": [
+        "harmonium",
+        null
+      ],
+      "groove": [
+        "funk",
+        "soul"
+      ],
+      "compStyle": [
+        "comp",
+        "arp"
+      ],
+      "bassStyle": [
+        "funk",
+        "syncopated"
+      ],
+      "swing": 0.12,
+      "reverb": 1.2,
+      "delay": 0.1,
+      "leadOct": 4,
+      "density": 0.8,
+      "palette": [
+        "#1A0E22",
+        "#5B1E8B",
+        "#C026A8",
+        "#FF7A00",
+        "#FFE14D"
+      ],
+      "mood": "vibrant"
+    },
+    "Latin": {
+      "bpm": [
+        95,
+        124
+      ],
+      "mode": "either",
+      "drumKit": "acoustic",
+      "lead": [
+        "guitar-nylon",
+        "trumpet",
+        "flute",
+        "piano",
+        "trombone"
+      ],
+      "comp": [
+        "guitar-nylon",
+        "piano"
+      ],
+      "bass": "bass-electric",
+      "pad": [
+        null
+      ],
+      "groove": [
+        "latin",
+        "soul"
+      ],
+      "compStyle": [
+        "arp",
+        "comp",
+        "fingerpick"
+      ],
+      "bassStyle": [
+        "syncopated",
+        "root"
+      ],
+      "swing": 0.08,
+      "reverb": 1.5,
+      "delay": 0.12,
+      "leadOct": 4,
+      "density": 0.7,
+      "palette": [
+        "#2A0E0E",
+        "#8A1C2A",
+        "#E0531B",
+        "#F2A900",
+        "#FBE7A1"
+      ],
+      "mood": "warm"
+    },
+    "Disco": {
+      "bpm": [
+        116,
+        128
+      ],
+      "mode": "major",
+      "drumKit": "acoustic",
+      "lead": [
+        "violin",
+        "piano",
+        "synth-saw",
+        "xylophone"
+      ],
+      "comp": [
+        "piano",
+        "synth-keys",
+        "guitar-electric"
+      ],
+      "bass": [
+        "bass-electric",
+        "synth-bass"
+      ],
+      "pad": [
+        "violin",
+        "synth-pad",
+        null
+      ],
+      "groove": [
+        "four",
+        "modern"
+      ],
+      "compStyle": [
+        "block",
+        "arp"
+      ],
+      "bassStyle": [
+        "octave",
+        "eighths"
+      ],
+      "swing": 0,
+      "reverb": 1.6,
+      "delay": 0.18,
+      "leadOct": 5,
+      "density": 0.78,
+      "palette": [
+        "#180A2A",
+        "#5B1E8B",
+        "#E0299B",
+        "#F2C94C",
+        "#7AE7FF"
+      ],
+      "mood": "vibrant"
+    },
+    "Lo-Fi": {
+      "bpm": [
+        68,
+        86
+      ],
+      "mode": "dorian",
+      "drumKit": "acoustic",
+      "lead": [
+        "piano",
+        "xylophone",
+        "harp",
+        "guitar-nylon"
+      ],
+      "comp": [
+        "piano",
+        "synth-keys",
+        "harmonium"
+      ],
+      "bass": [
+        "bass-electric",
+        "contrabass"
+      ],
+      "pad": [
+        "synth-pad",
+        "harmonium",
+        null
+      ],
+      "groove": [
+        "lofi"
+      ],
+      "compStyle": [
+        "block",
+        "arp",
+        "fingerpick"
+      ],
+      "bassStyle": [
+        "root",
+        "walking"
+      ],
+      "swing": 0.2,
+      "reverb": 2.3,
+      "delay": 0.18,
+      "leadOct": 5,
+      "density": 0.4,
+      "palette": [
+        "#1A1530",
+        "#3B2F5E",
+        "#6C5B9E",
+        "#C7A0D9",
+        "#7FD9C9"
+      ],
+      "mood": "cool"
+    },
+    "Trap": {
+      "bpm": [
+        130,
+        158
+      ],
+      "mode": "minor",
+      "drumKit": "trap",
+      "lead": [
+        "synth-pluck",
+        "piano",
+        "xylophone",
+        "synth-keys"
+      ],
+      "comp": [
+        "synth-keys",
+        "piano"
+      ],
+      "bass": [
+        "808"
+      ],
+      "pad": [
+        "synth-pad",
+        null
+      ],
+      "groove": [
+        "trap",
+        "halftime"
+      ],
+      "compStyle": [
+        "block",
+        "arp"
+      ],
+      "bassStyle": [
+        "root",
+        "syncopated"
+      ],
+      "swing": 0.06,
+      "reverb": 1.3,
+      "delay": 0.2,
+      "leadOct": 5,
+      "density": 0.4,
+      "palette": [
+        "#08060C",
+        "#1E1030",
+        "#5B1E8B",
+        "#B026FF",
+        "#19E0C4"
+      ],
+      "mood": "dark"
+    },
+    "Synthwave": {
+      "bpm": [
+        100,
+        118
+      ],
+      "mode": "minor",
+      "drumKit": "acoustic",
+      "lead": [
+        "synth-saw",
+        "synth-pluck"
+      ],
+      "comp": [
+        "synth-keys",
+        "synth-pad"
+      ],
+      "bass": [
+        "synth-bass",
+        "808"
+      ],
+      "pad": [
+        "synth-pad"
+      ],
+      "groove": [
+        "four",
+        "modern"
+      ],
+      "compStyle": [
+        "arp",
+        "block"
+      ],
+      "bassStyle": [
+        "octave",
+        "eighths"
+      ],
+      "swing": 0,
+      "reverb": 2.1,
+      "delay": 0.24,
+      "leadOct": 5,
+      "density": 0.72,
+      "palette": [
+        "#1A0B2E",
+        "#7A1FA2",
+        "#E0299B",
+        "#FF8E42",
+        "#2DE2E6"
+      ],
+      "mood": "vibrant"
+    },
+    "Drill": {
+      "bpm": [
+        138,
+        150
+      ],
+      "mode": "minor",
+      "drumKit": "trap",
+      "lead": [
+        "synth-pluck",
+        "piano"
+      ],
+      "comp": [
+        "piano",
+        "synth-keys"
+      ],
+      "bass": [
+        "808"
+      ],
+      "pad": [
+        "synth-pad",
+        null
+      ],
+      "groove": [
+        "trap",
+        "halftime"
+      ],
+      "compStyle": [
+        "block",
+        "arp"
+      ],
+      "bassStyle": [
+        "syncopated",
+        "root"
+      ],
+      "swing": 0.05,
+      "reverb": 1.4,
+      "delay": 0.18,
+      "leadOct": 4,
+      "density": 0.42,
+      "palette": [
+        "#06070A",
+        "#15202E",
+        "#2C3E54",
+        "#5A7894",
+        "#A9C2D6"
+      ],
+      "mood": "dark"
+    }
+  }
+}

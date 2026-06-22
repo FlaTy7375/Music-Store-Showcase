@@ -1,0 +1,130 @@
+
+.loading-indicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+.loading-indicator__visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading-indicator__ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(199, 185, 255, 0.14);
+  border-top-color: rgba(199, 185, 255, 0.72);
+  animation: loading-spin 0.95s linear infinite;
+}
+
+.loading-indicator__bars {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 3px;
+  height: 100%;
+  z-index: 1;
+}
+
+.loading-indicator__bars span {
+  width: 3px;
+  border-radius: 999px;
+  background: linear-gradient(to top, rgba(199, 185, 255, 0.55), var(--accent-color));
+  animation: loading-bar 0.85s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.loading-indicator__bars span:nth-child(1) {
+  height: 38%;
+  animation-delay: 0s;
+}
+
+.loading-indicator__bars span:nth-child(2) {
+  height: 62%;
+  animation-delay: 0.12s;
+}
+
+.loading-indicator__bars span:nth-child(3) {
+  height: 100%;
+  animation-delay: 0.24s;
+}
+
+.loading-indicator__bars span:nth-child(4) {
+  height: 54%;
+  animation-delay: 0.12s;
+}
+
+.loading-indicator__bars span:nth-child(5) {
+  height: 72%;
+  animation-delay: 0.36s;
+}
+
+.loading-indicator--xs .loading-indicator__visual {
+  width: 18px;
+  height: 18px;
+}
+
+.loading-indicator--xs .loading-indicator__bars {
+  gap: 2px;
+}
+
+.loading-indicator--xs .loading-indicator__bars span {
+  width: 2px;
+}
+
+.loading-indicator--sm .loading-indicator__visual {
+  width: 34px;
+  height: 34px;
+}
+
+.loading-indicator--md .loading-indicator__visual {
+  width: 44px;
+  height: 44px;
+}
+
+.loading-indicator--md .loading-indicator__bars {
+  gap: 4px;
+}
+
+.loading-indicator--md .loading-indicator__bars span {
+  width: 4px;
+}
+
+.loading-indicator--lg .loading-indicator__visual {
+  width: 56px;
+  height: 56px;
+}
+
+.loading-indicator--lg .loading-indicator__bars {
+  gap: 5px;
+}
+
+.loading-indicator--lg .loading-indicator__bars span {
+  width: 5px;
+}
+
+@keyframes loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes loading-bar {
+
+  0%,
+  100% {
+    transform: scaleY(0.45);
+    opacity: 0.55;
+  }
+
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,72 @@
+.app-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem;
+  padding-bottom: 110px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  background: linear-gradient(to right, #c7b9ff, #e8dfff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0 0 0.5rem 0;
+}
+
+.header p {
+  color: var(--text-muted);
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .app-container {
+    padding: 1.5rem 1.25rem 115px;
+  }
+}
+
+@media (max-width: 860px) {
+  .header h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .app-container {
+    padding: 1.25rem 1rem 135px;
+  }
+
+  .header {
+    margin-bottom: 1.25rem;
+  }
+
+  .header h1 {
+    font-size: 1.75rem;
+  }
+
+  .header p {
+    font-size: 0.92rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-container {
+    padding: 1rem 0.75rem 150px;
+  }
+
+  .header h1 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .app-container {
+    padding: 0.75rem 0.5rem 155px;
+  }
+}

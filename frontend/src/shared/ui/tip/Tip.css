@@ -1,0 +1,81 @@
+
+.tip-wrap {
+  position: relative;
+}
+
+.tip-wrap::after {
+  content: attr(data-tip);
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  padding: 0.35rem 0.55rem;
+  border-radius: 6px;
+  background: #3a3848;
+  color: #f0eef8;
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.25;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+  z-index: 3000;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+}
+
+.tip-wrap::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.15s ease, visibility 0.15s;
+  z-index: 3000;
+}
+
+.tip-top::after {
+  bottom: calc(100% + 8px);
+  top: auto;
+}
+
+.tip-top::before {
+  bottom: calc(100% + 3px);
+  border-top-color: #3a3848;
+}
+
+.tip-bottom::after {
+  top: calc(100% + 8px);
+  bottom: auto;
+  transform: translateX(-50%) translateY(-4px);
+}
+
+.tip-bottom::before {
+  top: calc(100% + 3px);
+  border-bottom-color: #3a3848;
+}
+
+.tip-wrap:hover::after,
+.tip-wrap:focus-visible::after,
+.tip-wrap:hover::before,
+.tip-wrap:focus-visible::before {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+.tip-bottom.tip-wrap:hover::after,
+.tip-bottom.tip-wrap:focus-visible::after {
+  transform: translateX(-50%) translateY(0);
+}
+
+@media (hover: none) and (pointer: coarse) {
+
+  .tip-wrap::after,
+  .tip-wrap::before {
+    display: none;
+  }
+}
